@@ -1,6 +1,6 @@
-# Face Recognition PCA + ANN
+# Face Recognition PCA + ANN — Legacy Pointer
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FFaceRecognition_PCA_ANN-181717?style=flat-square&logo=github)](https://github.com/kalyan870/FaceRecognition_PCA_ANN) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/FaceRecognition_PCA_ANN) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fface-recognition-pca-ann-legacy-181717?style=flat-square&logo=github)](https://github.com/kalyan870/face-recognition-pca-ann-legacy) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/face-recognition-pca-ann-legacy) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
 
 This repository is a legacy project pointer. The maintained implementation, setup guide, model files, and architecture notes live in the canonical repository:
 
@@ -14,7 +14,7 @@ The canonical app uses PCA (eigenfaces) to reduce face-image dimensions and an a
 
 ## Architecture
 
-![FaceRecognition_PCA_ANN architecture map](docs/images/facerecognition-pca-ann-architecture.png)
+![face-recognition-pca-ann-legacy architecture map](docs/images/facerecognition-pca-ann-architecture.png)
 
 [Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/facerecognition-pca-ann-architecture.svg)
 
