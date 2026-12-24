@@ -6,6 +6,8 @@ This repository is a legacy project pointer. The maintained implementation, setu
 
 **[Open FaceRecognition-PCA-ANN](https://github.com/kalyan870/FaceRecognition-PCA-ANN)**
 
+> **Hosted demo status (checked 24 Dec 2026):** The linked Streamlit app is asleep due to inactivity. This repository is a legacy pointer to the canonical PCA + ANN implementation.
+
 ## Project overview
 
 The canonical app uses PCA (eigenfaces) to reduce face-image dimensions and an artificial neural network to classify enrolled identities. It includes a Streamlit interface, dataset preparation scripts, and model artifacts.
