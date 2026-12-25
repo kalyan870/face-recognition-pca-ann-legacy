@@ -1,6 +1,6 @@
-# FaceRecognition_PCA_ANN — architecture and repository status
+# Face Recognition PCA + ANN — Legacy Pointer — architecture and repository status
 
-**Repository:** [https://github.com/kalyan870/FaceRecognition_PCA_ANN](https://github.com/kalyan870/FaceRecognition_PCA_ANN)
+**Repository:** [https://github.com/kalyan870/face-recognition-pca-ann-legacy](https://github.com/kalyan870/face-recognition-pca-ann-legacy)
 
 **Live link:** https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/
 
